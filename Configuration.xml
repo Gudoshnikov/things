@@ -251,9 +251,9 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<CommonPicture>ПустаяКартинка</CommonPicture>
-			<CommandGroup>Этикетки</CommandGroup>
 			<CommonModule>ПечатьНаКлиенте</CommonModule>
 			<CommonModule>НастройкиНаСервере</CommonModule>
+			<CommandGroup>Этикетки</CommandGroup>
 			<Constant>ИмяБазы</Constant>
 			<Constant>СпрашиватьКоличествоКопийПриПечати</Constant>
 			<Catalog>Вещи</Catalog>
