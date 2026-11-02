@@ -1,0 +1,445 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Справка платформы</v8:content>
+		</v8:item>
+	</Title>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<SaveDataInSettings>UseList</SaveDataInSettings>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="СП_Пояснение" id="202">
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<TextColor>style:FieldSelectionBackColor</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Индекс справки синтакс-помощника платформы (файл shcntx_ru.hbk) для инструментов platform_help и platform_help_index. Первый вызов инструмента запускает сборку индекса для версии сервера сам; здесь можно собрать индекс заново, загрузить справку другой версии из файла и удалить ненужную версию.</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="СП_ПояснениеКонтекстноеМеню" id="203"/>
+			<ExtendedTooltip name="СП_ПояснениеРасширеннаяПодсказка" id="204"/>
+		</LabelDecoration>
+		<InputField name="СП_ПолеФайлНаСервере" id="205">
+			<DataPath>СП_ФайлНаСервере</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Файл справки платформы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Файл shcntx_ru.hbk в папке установленной платформы. Из него строится индекс справки текущей версии.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>80</Width>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ContextMenu name="СП_ПолеФайлНаСервереКонтекстноеМеню" id="206"/>
+			<ExtendedTooltip name="СП_ПолеФайлНаСервереРасширеннаяПодсказка" id="207"/>
+		</InputField>
+		<InputField name="СП_ПолеПолнотекстовыйПоиск" id="208">
+			<DataPath>СП_ПолнотекстовыйПоиск</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Полнотекстовый поиск</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройка полнотекстового поиска базы. Если он разрешён и индекс актуален, поиск по справке точнее и быстрее.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>40</Width>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ContextMenu name="СП_ПолеПолнотекстовыйПоискКонтекстноеМеню" id="209"/>
+			<ExtendedTooltip name="СП_ПолеПолнотекстовыйПоискРасширеннаяПодсказка" id="210"/>
+		</InputField>
+		<InputField name="СП_ПолеВерсия" id="211">
+			<DataPath>СП_Версия</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Версия платформы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Версия платформы, на которой работает база. Её справка используется по умолчанию.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>20</Width>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ContextMenu name="СП_ПолеВерсияКонтекстноеМеню" id="212"/>
+			<ExtendedTooltip name="СП_ПолеВерсияРасширеннаяПодсказка" id="213"/>
+		</InputField>
+		<Table name="СП_ТаблицаВерсийЭлемент" id="224">
+			<ReadOnly>true</ReadOnly>
+			<ChangeRowSet>false</ChangeRowSet>
+			<ChangeRowOrder>false</ChangeRowOrder>
+			<DataPath>СП_ТаблицаВерсий</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СП_ТаблицаВерсийЭлементКонтекстноеМеню" id="225"/>
+			<AutoCommandBar name="СП_ТаблицаВерсийЭлементКоманднаяПанель" id="226">
+				<ChildItems>
+					<Button name="СП_КнопкаОбновить" id="216">
+						<Type>CommandBarButton</Type>
+						<Representation>Picture</Representation>
+						<CommandName>Form.Command.СП_Обновить</CommandName>
+						<Picture>
+							<xr:Ref>StdPicture.Refresh</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<ExtendedTooltip name="СП_КнопкаОбновитьРасширеннаяПодсказка" id="217"/>
+					</Button>
+					<Popup name="СП_ЗагрузитьСправку" id="258">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Загрузить справку</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Загрузить справку платформы и построить индекс</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СП_ЗагрузитьСправкуРасширеннаяПодсказка" id="259"/>
+						<ChildItems>
+							<Button name="СП_КнопкаСобратьССервера" id="218">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.СП_СобратьССервера</CommandName>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Текущей версии платформы</v8:content>
+									</v8:item>
+								</Title>
+								<ExtendedTooltip name="СП_КнопкаСобратьССервераРасширеннаяПодсказка" id="219"/>
+							</Button>
+							<Button name="СП_КнопкаЗагрузитьИзФайла" id="220">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.СП_ЗагрузитьИзФайла</CommandName>
+								<ExtendedTooltip name="СП_КнопкаЗагрузитьИзФайлаРасширеннаяПодсказка" id="221"/>
+							</Button>
+						</ChildItems>
+					</Popup>
+					<Button name="СП_КнопкаУдалитьВерсию" id="222">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.СП_УдалитьВерсию</CommandName>
+						<ExtendedTooltip name="СП_КнопкаУдалитьВерсиюРасширеннаяПодсказка" id="223"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СП_ТаблицаВерсийЭлементРасширеннаяПодсказка" id="227"/>
+			<SearchStringAddition name="СП_ТаблицаВерсийЭлементСтрокаПоиска" id="228">
+				<AdditionSource>
+					<Item>СП_ТаблицаВерсийЭлемент</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СП_ТаблицаВерсийЭлементСтрокаПоискаКонтекстноеМеню" id="229"/>
+				<ExtendedTooltip name="СП_ТаблицаВерсийЭлементСтрокаПоискаРасширеннаяПодсказка" id="230"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СП_ТаблицаВерсийЭлементСостояниеПросмотра" id="231">
+				<AdditionSource>
+					<Item>СП_ТаблицаВерсийЭлемент</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СП_ТаблицаВерсийЭлементСостояниеПросмотраКонтекстноеМеню" id="232"/>
+				<ExtendedTooltip name="СП_ТаблицаВерсийЭлементСостояниеПросмотраРасширеннаяПодсказка" id="233"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СП_ТаблицаВерсийЭлементУправлениеПоиском" id="234">
+				<AdditionSource>
+					<Item>СП_ТаблицаВерсийЭлемент</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СП_ТаблицаВерсийЭлементУправлениеПоискомКонтекстноеМеню" id="235"/>
+				<ExtendedTooltip name="СП_ТаблицаВерсийЭлементУправлениеПоискомРасширеннаяПодсказка" id="236"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="СП_ТаблицаВерсийВерсияПлатформы" id="237">
+					<DataPath>СП_ТаблицаВерсий.ВерсияПлатформы</DataPath>
+					<ContextMenu name="СП_ТаблицаВерсийВерсияПлатформыКонтекстноеМеню" id="238"/>
+					<ExtendedTooltip name="СП_ТаблицаВерсийВерсияПлатформыРасширеннаяПодсказка" id="239"/>
+				</InputField>
+				<InputField name="СП_ТаблицаВерсийСостояние" id="240">
+					<DataPath>СП_ТаблицаВерсий.Состояние</DataPath>
+					<ContextMenu name="СП_ТаблицаВерсийСостояниеКонтекстноеМеню" id="241"/>
+					<ExtendedTooltip name="СП_ТаблицаВерсийСостояниеРасширеннаяПодсказка" id="242"/>
+				</InputField>
+				<InputField name="СП_ТаблицаВерсийПрогресс" id="243">
+					<DataPath>СП_ТаблицаВерсий.Прогресс</DataPath>
+					<ContextMenu name="СП_ТаблицаВерсийПрогрессКонтекстноеМеню" id="244"/>
+					<ExtendedTooltip name="СП_ТаблицаВерсийПрогрессРасширеннаяПодсказка" id="245"/>
+				</InputField>
+				<InputField name="СП_ТаблицаВерсийИсточник" id="246">
+					<DataPath>СП_ТаблицаВерсий.Источник</DataPath>
+					<ContextMenu name="СП_ТаблицаВерсийИсточникКонтекстноеМеню" id="247"/>
+					<ExtendedTooltip name="СП_ТаблицаВерсийИсточникРасширеннаяПодсказка" id="248"/>
+				</InputField>
+				<InputField name="СП_ТаблицаВерсийДатаНачала" id="249">
+					<DataPath>СП_ТаблицаВерсий.ДатаНачала</DataPath>
+					<ContextMenu name="СП_ТаблицаВерсийДатаНачалаКонтекстноеМеню" id="250"/>
+					<ExtendedTooltip name="СП_ТаблицаВерсийДатаНачалаРасширеннаяПодсказка" id="251"/>
+				</InputField>
+				<InputField name="СП_ТаблицаВерсийДатаЗавершения" id="252">
+					<DataPath>СП_ТаблицаВерсий.ДатаЗавершения</DataPath>
+					<ContextMenu name="СП_ТаблицаВерсийДатаЗавершенияКонтекстноеМеню" id="253"/>
+					<ExtendedTooltip name="СП_ТаблицаВерсийДатаЗавершенияРасширеннаяПодсказка" id="254"/>
+				</InputField>
+				<InputField name="СП_ТаблицаВерсийОписаниеОшибки" id="255">
+					<DataPath>СП_ТаблицаВерсий.ОписаниеОшибки</DataPath>
+					<ContextMenu name="СП_ТаблицаВерсийОписаниеОшибкиКонтекстноеМеню" id="256"/>
+					<ExtendedTooltip name="СП_ТаблицаВерсийОписаниеОшибкиРасширеннаяПодсказка" id="257"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.mcp_ИнструментСправкаПлатформы</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="СП_ТаблицаВерсий" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Версии справки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ВерсияПлатформы" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Версия платформы</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Состояние" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Состояние</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Прогресс" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Прогресс</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Источник" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Источник</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаНачала" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата начала</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаЗавершения" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата завершения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="ОписаниеОшибки" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Описание ошибки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="СП_Версия" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Версия платформы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>20</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СП_ФайлНаСервере" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Файл справки на сервере</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СП_ПолнотекстовыйПоиск" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Полнотекстовый поиск</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СП_Обновить" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перечитать список версий и состояние сборки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СП_Обновить</Action>
+		</Command>
+		<Command name="СП_СобратьССервера" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текущей версии платформы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Построить индекс из файла справки установленной платформы (версия, на которой работает база)</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СП_СобратьССервера</Action>
+		</Command>
+		<Command name="СП_ЗагрузитьИзФайла" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Из файла...</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать файл shcntx_ru.hbk другой версии платформы и построить по нему индекс</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СП_ЗагрузитьИзФайла</Action>
+		</Command>
+		<Command name="СП_УдалитьВерсию" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить версию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить индекс выбранной версии справки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СП_УдалитьВерсию</Action>
+		</Command>
+	</Commands>
+</Form>
