@@ -1,0 +1,22 @@
+{
+  "exclude_dirs": ["cf_vendor", ".build", "build"],
+  "exclude_file_patterns": ["DumpFilesIndex.txt", "ConfigDumpInfo.xml"],
+  "extra_text_extensions": [],
+  "max_file_size": 1048576,
+  "max_code_file_size_bytes": 5242880,
+  "max_files": 0,
+  "bulk_threshold": 10,
+  "languages": ["bsl"],
+  "repo_language": "bsl",
+  "batch_size": 2000,
+  "chunk_budget_bytes": 536870912,
+  "storage_mode": "auto",
+  "memory_max_percent": 50,
+  "memory_estimate_factor": 2.0,
+  "debounce_ms": 1500,
+  "quick_window_ms": 50,
+  "batch_ms": 30000,
+  "bulk_batch_threshold": 8000,
+  "flush_interval_sec": 30,
+  "defer_fts": false
+}
