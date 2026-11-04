@@ -3,7 +3,15 @@
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<SaveDataInSettings>UseList</SaveDataInSettings>
 	<SettingsStorage>e353a1f8-d8cd-4342-9e3f-e0a5d047f0e6</SettingsStorage>
-	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаВыгрузитьКаталогДляТелефона" id="34">
+				<Type>CommandBarButton</Type>
+				<CommandName>Catalog.Вещи.Command.ВыгрузитьКаталогДляТелефона</CommandName>
+				<ExtendedTooltip name="ФормаВыгрузитьКаталогДляТелефонаРасширеннаяПодсказка" id="35"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
 	<Events>
 		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="OnClose">ПриЗакрытии</Event>
