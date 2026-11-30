@@ -76,9 +76,7 @@ CLAUDE.local.md
 src/.code-index/*
 !src/.code-index/config.json
 
-.agents/skills/source-command-opsx-apply/SKILL.md
-.agents/skills/source-command-opsx-archive/SKILL.md
-.agents/skills/source-command-opsx-explore/SKILL.md
-.agents/skills/source-command-opsx-propose/SKILL.md
-.agents/skills/source-command-opsx-sync/SKILL.md
-.agents/skills/source-command-opsx-update/SKILL.md
+# Локальные агенты и спецификации OpenSpec
+.agents/
+openspec/
+
