@@ -2,7 +2,10 @@
   "mcpServers": {
     "things-test": {
       "type": "http",
-      "url": "http://localhost/things_dev/hs/mcp/"
+      "url": "http://localhost/things_dev/hs/mcp/",
+      "headers": {
+        "Authorization": "Basic ${ONEC_MCP_BASIC}"
+      }
     },
     "v8std": {
       "type": "http",
