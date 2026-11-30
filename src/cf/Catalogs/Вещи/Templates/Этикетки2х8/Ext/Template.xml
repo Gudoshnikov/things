@@ -10,21 +10,33 @@
 		</languageInfo>
 	</languageSettings>
 	<columns>
-		<size>1</size>
+		<size>3</size>
 		<columnsItem>
 			<index>0</index>
 			<column>
 				<formatIndex>1</formatIndex>
 			</column>
 		</columnsItem>
+		<columnsItem>
+			<index>1</index>
+			<column>
+				<formatIndex>2</formatIndex>
+			</column>
+		</columnsItem>
 	</columns>
 	<rowsItem>
 		<index>0</index>
 		<row>
-			<formatIndex>2</formatIndex>
+			<formatIndex>3</formatIndex>
 			<c>
 				<c>
-					<f>3</f>
+					<f>4</f>
+					<parameter>НомерШтрихкода</parameter>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
 					<parameter>МестоХранения</parameter>
 				</c>
 			</c>
@@ -33,10 +45,10 @@
 	<rowsItem>
 		<index>1</index>
 		<row>
-			<formatIndex>4</formatIndex>
+			<formatIndex>6</formatIndex>
 			<c>
 				<c>
-					<f>5</f>
+					<f>7</f>
 					<parameter>Строка</parameter>
 				</c>
 			</c>
@@ -47,7 +59,7 @@
 		<row>
 			<c>
 				<c>
-					<f>6</f>
+					<f>8</f>
 				</c>
 			</c>
 		</row>
@@ -57,7 +69,7 @@
 		<row>
 			<c>
 				<c>
-					<f>6</f>
+					<f>8</f>
 				</c>
 			</c>
 		</row>
@@ -67,7 +79,7 @@
 		<row>
 			<c>
 				<c>
-					<f>6</f>
+					<f>8</f>
 				</c>
 			</c>
 		</row>
@@ -77,7 +89,7 @@
 		<row>
 			<c>
 				<c>
-					<f>6</f>
+					<f>8</f>
 				</c>
 			</c>
 		</row>
@@ -87,7 +99,7 @@
 		<row>
 			<c>
 				<c>
-					<f>6</f>
+					<f>8</f>
 				</c>
 			</c>
 		</row>
@@ -97,7 +109,7 @@
 		<row>
 			<c>
 				<c>
-					<f>6</f>
+					<f>8</f>
 				</c>
 			</c>
 		</row>
@@ -107,15 +119,37 @@
 		<row>
 			<c>
 				<c>
-					<f>6</f>
+					<f>8</f>
 				</c>
 			</c>
 		</row>
 	</rowsItem>
+	<drawing>
+		<drawingType>Picture</drawingType>
+		<id>1</id>
+		<formatIndex>9</formatIndex>
+		<beginRow>0</beginRow>
+		<beginRowOffset>9</beginRowOffset>
+		<endRow>0</endRow>
+		<endRowOffset>86</endRowOffset>
+		<beginColumn>0</beginColumn>
+		<beginColumnOffset>11</beginColumnOffset>
+		<endColumn>0</endColumn>
+		<endColumnOffset>371</endColumnOffset>
+		<autoSize>false</autoSize>
+		<pictureSize>Proportionally</pictureSize>
+		<zOrder>1</zOrder>
+		<pictureIndex>0</pictureIndex>
+	</drawing>
 	<templateMode>true</templateMode>
-	<defaultFormatIndex>7</defaultFormatIndex>
+	<defaultFormatIndex>10</defaultFormatIndex>
 	<height>2</height>
 	<vgRows>2</vgRows>
+	<merge>
+		<r>1</r>
+		<c>0</c>
+		<w>1</w>
+	</merge>
 	<namedItem xsi:type="NamedItemCells">
 		<name>Область</name>
 		<area>
@@ -123,31 +157,54 @@
 			<beginRow>0</beginRow>
 			<endRow>1</endRow>
 			<beginColumn>0</beginColumn>
-			<endColumn>0</endColumn>
+			<endColumn>1</endColumn>
 		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemDrawing">
+		<name>Штрихкод</name>
+		<drawingID>1</drawingID>
 	</namedItem>
 	<line width="2" gap="false">
 		<v8ui:style xsi:type="v8ui:SpreadsheetDocumentCellLineType">Solid</v8ui:style>
 	</line>
+	<line width="1" gap="false">
+		<v8ui:style xsi:type="v8ui:SpreadsheetDocumentDrawingLineType">None</v8ui:style>
+	</line>
+	<font faceName="Arial" height="8" bold="false" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<font faceName="Arial" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<format>
-		<width>408</width>
+		<width>146</width>
 	</format>
 	<format>
-		<height>60</height>
+		<width>262</width>
+	</format>
+	<format>
+		<height>128</height>
 	</format>
 	<format>
 		<font>0</font>
 		<border>0</border>
 		<height>196</height>
 		<width>408</width>
+		<horizontalAlignment>Center</horizontalAlignment>
+		<verticalAlignment>Bottom</verticalAlignment>
+		<backColor>style:ReportHeaderBackColor</backColor>
+		<textPlacement>Cut</textPlacement>
+		<fillType>Parameter</fillType>
+	</format>
+	<format>
+		<font>1</font>
+		<border>0</border>
+		<height>196</height>
+		<width>408</width>
 		<horizontalAlignment>Left</horizontalAlignment>
+		<verticalAlignment>Bottom</verticalAlignment>
 		<backColor>style:ReportHeaderBackColor</backColor>
 		<textPlacement>Wrap</textPlacement>
 		<fillType>Parameter</fillType>
 	</format>
 	<format>
-		<height>332</height>
+		<height>264</height>
 	</format>
 	<format>
 		<border>0</border>
@@ -159,6 +216,11 @@
 	</format>
 	<format>
 		<width>840</width>
+	</format>
+	<format>
+		<drawingBorder>1</drawingBorder>
+		<verticalAlignment>Top</verticalAlignment>
+		<backColor>style:FieldBackColor</backColor>
 	</format>
 	<format>
 		<width>72</width>

@@ -10,21 +10,32 @@
 		</languageInfo>
 	</languageSettings>
 	<columns>
-		<size>1</size>
+		<size>2</size>
 		<columnsItem>
 			<index>0</index>
 			<column>
 				<formatIndex>1</formatIndex>
 			</column>
 		</columnsItem>
+		<columnsItem>
+			<index>1</index>
+			<column>
+				<formatIndex>2</formatIndex>
+			</column>
+		</columnsItem>
 	</columns>
 	<rowsItem>
 		<index>0</index>
 		<row>
-			<formatIndex>2</formatIndex>
+			<formatIndex>3</formatIndex>
 			<c>
 				<c>
-					<f>3</f>
+					<f>4</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
 					<parameter>Наименование</parameter>
 				</c>
 			</c>
@@ -33,34 +44,66 @@
 	<rowsItem>
 		<index>1</index>
 		<row>
-			<formatIndex>4</formatIndex>
-			<empty>true</empty>
+			<formatIndex>6</formatIndex>
+			<c>
+				<c>
+					<f>7</f>
+					<parameter>НомерШтрихкода</parameter>
+				</c>
+			</c>
 		</row>
 	</rowsItem>
 	<rowsItem>
 		<index>2</index>
 		<row>
-			<formatIndex>5</formatIndex>
+			<formatIndex>8</formatIndex>
 			<c>
 				<c>
-					<f>6</f>
+					<f>9</f>
 					<parameter>Строка</parameter>
 				</c>
 			</c>
 		</row>
 	</rowsItem>
+	<drawing>
+		<drawingType>Picture</drawingType>
+		<id>2</id>
+		<formatIndex>10</formatIndex>
+		<beginRow>0</beginRow>
+		<beginRowOffset>11</beginRowOffset>
+		<endRow>0</endRow>
+		<endRowOffset>192</endRowOffset>
+		<beginColumn>0</beginColumn>
+		<beginColumnOffset>11</beginColumnOffset>
+		<endColumn>0</endColumn>
+		<endColumnOffset>744</endColumnOffset>
+		<autoSize>false</autoSize>
+		<pictureSize>Proportionally</pictureSize>
+		<zOrder>1</zOrder>
+		<pictureIndex>0</pictureIndex>
+	</drawing>
 	<templateMode>true</templateMode>
-	<defaultFormatIndex>7</defaultFormatIndex>
+	<defaultFormatIndex>11</defaultFormatIndex>
 	<height>3</height>
 	<vgRows>3</vgRows>
+	<merge>
+		<r>0</r>
+		<c>1</c>
+		<h>1</h>
+	</merge>
+	<merge>
+		<r>2</r>
+		<c>0</c>
+		<w>1</w>
+	</merge>
 	<namedItem xsi:type="NamedItemCells">
 		<name>Заголовок</name>
 		<area>
-			<type>Rectangle</type>
+			<type>Rows</type>
 			<beginRow>0</beginRow>
 			<endRow>1</endRow>
-			<beginColumn>0</beginColumn>
-			<endColumn>0</endColumn>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
@@ -70,8 +113,12 @@
 			<beginRow>2</beginRow>
 			<endRow>2</endRow>
 			<beginColumn>0</beginColumn>
-			<endColumn>0</endColumn>
+			<endColumn>1</endColumn>
 		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemDrawing">
+		<name>Штрихкод</name>
+		<drawingID>2</drawingID>
 	</namedItem>
 	<printSettings>
 		<pageOrientation>Portrait</pageOrientation>
@@ -95,41 +142,81 @@
 		<duplexType>UsePrinterSettings</duplexType>
 		<pagePlacementAlternation>Auto</pagePlacementAlternation>
 	</printSettings>
+	<line width="1" gap="false">
+		<v8ui:style xsi:type="v8ui:SpreadsheetDocumentCellLineType">None</v8ui:style>
+	</line>
 	<line width="2" gap="false">
 		<v8ui:style xsi:type="v8ui:SpreadsheetDocumentCellLineType">Solid</v8ui:style>
 	</line>
+	<line width="1" gap="false">
+		<v8ui:style xsi:type="v8ui:SpreadsheetDocumentDrawingLineType">None</v8ui:style>
+	</line>
 	<font faceName="Arial" height="70" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
+	<font faceName="Arial" height="42" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
+	<font faceName="Arial" height="28" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<font faceName="Arial" height="18" bold="false" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<format>
-		<width>780</width>
+		<width>288</width>
 	</format>
 	<format>
-		<height>0</height>
+		<width>492</width>
+	</format>
+	<format>
+		<height>224</height>
 	</format>
 	<format>
 		<font>0</font>
-		<bottomBorder>0</bottomBorder>
+		<border>0</border>
 		<height>0</height>
 		<width>780</width>
 		<horizontalAlignment>Left</horizontalAlignment>
 		<verticalAlignment>Bottom</verticalAlignment>
 		<textPlacement>Wrap</textPlacement>
-		<fillType>Parameter</fillType>
+		<fillType>Text</fillType>
 	</format>
 	<format>
-		<height>40</height>
+		<font>1</font>
+		<leftBorder>0</leftBorder>
+		<topBorder>0</topBorder>
+		<bottomBorder>1</bottomBorder>
+		<height>0</height>
+		<width>780</width>
+		<horizontalAlignment>Left</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+		<fillType>Parameter</fillType>
+		<indent>1</indent>
+	</format>
+	<format>
+		<height>192</height>
+	</format>
+	<format>
+		<font>2</font>
+		<leftBorder>0</leftBorder>
+		<topBorder>0</topBorder>
+		<rightBorder>0</rightBorder>
+		<bottomBorder>1</bottomBorder>
+		<horizontalAlignment>Center</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+		<textPlacement>Cut</textPlacement>
+		<fillType>Parameter</fillType>
 	</format>
 	<format>
 		<height>0</height>
 	</format>
 	<format>
-		<font>1</font>
+		<font>3</font>
 		<height>0</height>
 		<width>780</width>
 		<horizontalAlignment>Left</horizontalAlignment>
 		<verticalAlignment>Top</verticalAlignment>
 		<textPlacement>Wrap</textPlacement>
 		<fillType>Parameter</fillType>
+	</format>
+	<format>
+		<drawingBorder>2</drawingBorder>
+		<verticalAlignment>Top</verticalAlignment>
+		<backColor>style:FieldBackColor</backColor>
 	</format>
 	<format>
 		<width>72</width>

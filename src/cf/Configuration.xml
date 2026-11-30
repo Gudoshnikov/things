@@ -148,7 +148,7 @@
 				</app:functionality>
 				<app:functionality>
 					<app:functionality>Camera</app:functionality>
-					<app:use>false</app:use>
+					<app:use>true</app:use>
 				</app:functionality>
 				<app:functionality>
 					<app:functionality>Microphone</app:functionality>
@@ -184,7 +184,7 @@
 				</app:functionality>
 				<app:functionality>
 					<app:functionality>BarcodeScanning</app:functionality>
-					<app:use>false</app:use>
+					<app:use>true</app:use>
 				</app:functionality>
 				<app:functionality>
 					<app:functionality>BackgroundAudioRecording</app:functionality>
@@ -250,11 +250,18 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Role>Администратор</Role>
+			<Role>МобильныйПользователь</Role>
 			<CommonPicture>ПустаяКартинка</CommonPicture>
-			<CommonModule>ПечатьНаКлиенте</CommonModule>
 			<CommonModule>НастройкиНаСервере</CommonModule>
+			<CommonModule>ОбменМобильных</CommonModule>
+			<CommonModule>ПечатьНаКлиенте</CommonModule>
+			<CommonModule>ШтрихкодCode128</CommonModule>
+			<ExchangePlan>Мобильные</ExchangePlan>
 			<CommandGroup>Этикетки</CommandGroup>
+			<Constant>ИдентификаторУстройства</Constant>
 			<Constant>ИмяБазы</Constant>
+			<Constant>ПрефиксУстройства</Constant>
 			<Constant>СпрашиватьКоличествоКопийПриПечати</Constant>
 			<Catalog>Вещи</Catalog>
 			<Catalog>Походы</Catalog>

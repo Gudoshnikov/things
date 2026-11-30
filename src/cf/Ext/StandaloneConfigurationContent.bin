@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<StandaloneContent xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<UsedItem>
+		<Metadata>Catalog.Вещи</Metadata>
+	</UsedItem>
+	<UsedItem>
+		<Metadata>Constant.ИдентификаторУстройства</Metadata>
+	</UsedItem>
+	<UsedItem>
+		<Metadata>Constant.ИмяБазы</Metadata>
+	</UsedItem>
+	<UsedItem>
+		<Metadata>Constant.ПрефиксУстройства</Metadata>
+	</UsedItem>
+	<UsedItem>
+		<Metadata>ExchangePlan.Мобильные</Metadata>
+	</UsedItem>
+	<UsedItem>
+		<Metadata>CommonModule.ПечатьНаКлиенте</Metadata>
+	</UsedItem>
+	<UsedItem>
+		<Metadata>CommonModule.НастройкиНаСервере</Metadata>
+	</UsedItem>
+	<UsedItem>
+		<Metadata>CommonModule.ШтрихкодCode128</Metadata>
+	</UsedItem>
+	<UsedItem>
+		<Metadata>CommonModule.ОбменМобильных</Metadata>
+	</UsedItem>
+	<PriorityItem>
+		<Metadata>CommonModule.ОбменМобильных</Metadata>
+		<Priority>LocalServer</Priority>
+	</PriorityItem>
+	<DataExchangeSettings>
+		<ExchangePlanUUID>ExchangePlan.Мобильные</ExchangePlanUUID>
+		<ExchangeOnChangeData>true</ExchangeOnChangeData>
+		<ExchangePeriod>300</ExchangePeriod>
+		<TransactionCount>1000</TransactionCount>
+		<InactiveNodesCleanupTimeout>0</InactiveNodesCleanupTimeout>
+		<NoCodeCorrection>Catalog.Вещи</NoCodeCorrection>
+	</DataExchangeSettings>
+</StandaloneContent>
