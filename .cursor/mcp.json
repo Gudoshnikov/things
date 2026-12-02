@@ -4,7 +4,14 @@
       "type": "http",
       "url": "http://localhost/things_dev/hs/mcp/",
       "headers": {
-        "Authorization": "Basic ${ONEC_MCP_BASIC}"
+        "Authorization": "Basic ${env:ONEC_MCP_BASIC}"
+      }
+    },
+    "mobile-maker": {
+      "type": "http",
+      "url": "http://localhost/mobile_maker/hs/mcp/",
+      "headers": {
+        "Authorization": "Basic ${env:ONEC_MCP_BASIC}"
       }
     },
     "v8std": {

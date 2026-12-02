@@ -41,7 +41,8 @@ ehthumbs.db
 *.swp
 *.swo
 *~
-.cursor/
+.cursor/*
+!.cursor/mcp.json
 .codex/
 
 # Каталог шаблона Claude Code. Правила, скиллы и агенты версионируются вместе с проектом —
@@ -51,6 +52,9 @@ ehthumbs.db
 
 # Артефакты сборки (сюда пишет 1c-batch) и среды выполнения
 /build/
+mobile/**/build/
+mobile/**/.gradle/
+mobile/**/local.properties
 dist/
 target/
 node_modules/
