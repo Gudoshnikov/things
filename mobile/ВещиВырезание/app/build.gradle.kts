@@ -17,7 +17,19 @@ android {
         }
         externalNativeBuild {
             cmake {
-                val includeDir = providers.gradleProperty("onecInclude").orNull ?: ""
+                val includeFromGradle = providers.gradleProperty("onecInclude").orNull
+                val includeDir = if (!includeFromGradle.isNullOrBlank()) {
+                    includeFromGradle
+                } else {
+                    val localPropertiesFile = rootProject.file("local.properties")
+                    if (localPropertiesFile.isFile) {
+                        val properties = java.util.Properties()
+                        localPropertiesFile.inputStream().use { properties.load(it) }
+                        properties.getProperty("onecInclude").orEmpty()
+                    } else {
+                        ""
+                    }
+                }
                 arguments += "-DONEC_INCLUDE=${includeDir}"
             }
         }

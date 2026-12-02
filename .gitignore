@@ -54,6 +54,8 @@ ehthumbs.db
 /build/
 mobile/**/build/
 mobile/**/.gradle/
+mobile/**/.cxx/
+mobile/**/*.zip
 mobile/**/local.properties
 dist/
 target/
