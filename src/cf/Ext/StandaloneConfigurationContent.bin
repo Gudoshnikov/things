@@ -27,6 +27,12 @@
 	<UsedItem>
 		<Metadata>CommonModule.ОбменМобильных</Metadata>
 	</UsedItem>
+	<UsedItem>
+		<Metadata>Role.МобильныйПользователь</Metadata>
+	</UsedItem>
+	<UsedItem>
+		<Metadata>CommonTemplate.ВещиВырезаниеФото</Metadata>
+	</UsedItem>
 	<PriorityItem>
 		<Metadata>CommonModule.ОбменМобильных</Metadata>
 		<Priority>LocalServer</Priority>

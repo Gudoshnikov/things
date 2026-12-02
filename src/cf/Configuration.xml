@@ -49,7 +49,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor/>
-			<Version/>
+			<Version>1.0.2</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
@@ -250,9 +250,10 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<CommonPicture>ПустаяКартинка</CommonPicture>
 			<Role>Администратор</Role>
 			<Role>МобильныйПользователь</Role>
-			<CommonPicture>ПустаяКартинка</CommonPicture>
+			<CommonTemplate>ВещиВырезаниеФото</CommonTemplate>
 			<CommonModule>НастройкиНаСервере</CommonModule>
 			<CommonModule>ОбменМобильных</CommonModule>
 			<CommonModule>ПечатьНаКлиенте</CommonModule>
